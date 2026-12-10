@@ -1,0 +1,14 @@
+Typewriter distributes the four unmodified OpenType TeX Gyre Schola fonts,
+version 2.005, by Boguslaw Jackowski and Janusz M. Nowacki.
+
+The complete upstream package, including the other files named in the
+original manifest, is available at:
+https://ctan.org/pkg/tex-gyre
+https://mirrors.ctan.org/fonts/tex-gyre.zip
+
+The bundled files are governed by GUST-FONT-LICENSE.txt and the LaTeX
+Project Public License 1.3c or later. Upstream README and manifest are
+included without alteration. The font files have not been renamed or modified.
+
+Typewriter's adjustable line spacing is an application-level WPF composite
+font mapping; it does not modify these font files.

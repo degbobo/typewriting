@@ -1,0 +1,10 @@
+.cache/
+**/bin/
+**/obj/
+output/
+test-results/
+tmp/
+*.log
+*.user
+*.suo
+.vs/

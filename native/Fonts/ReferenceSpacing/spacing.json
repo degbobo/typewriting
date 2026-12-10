@@ -1,0 +1,289 @@
+[
+  {
+    "number": 0,
+    "text": "others, the Bohr principles led soon to a semiquantitative descrip-",
+    "desired": 3.6270370370370393,
+    "em": 0.1769286359530263,
+    "ink": 525.3566666666667
+  },
+  {
+    "number": 1,
+    "text": "tion of the energy levels of these atoms.  This, in turn, gave a",
+    "desired": 7.160256410256404,
+    "em": 0.3492808005003124,
+    "ink": 464.91666666666674
+  },
+  {
+    "number": 2,
+    "text": "great impetus to the experimental study of these spectra.  Simi-",
+    "desired": 5.551666666666668,
+    "em": 0.27081300813008136,
+    "ink": 502.48333333333335
+  },
+  {
+    "number": 3,
+    "text": "larly the simple model of two masses which could rotate about",
+    "desired": 6.926666666666668,
+    "em": 0.3378861788617887,
+    "ink": 488.73333333333335
+  },
+  {
+    "number": 4,
+    "text": "their center of mass and could execute small oscillations along",
+    "desired": 7.232222222222216,
+    "em": 0.35279132791327883,
+    "ink": 492.91
+  },
+  {
+    "number": 5,
+    "text": "their line of centers greatly clarified the study of the band",
+    "desired": 10.885666666666665,
+    "em": 0.5310081300813008,
+    "ink": 449.1433333333333
+  },
+  {
+    "number": 6,
+    "text": "spectra emitted by diatomic molecules, relating these compli-",
+    "desired": 8.980476190476184,
+    "em": 0.4380720092915211,
+    "ink": 495.1366666666667
+  },
+  {
+    "number": 7,
+    "text": "cated spectra to the forces which bind the atoms together into",
+    "desired": 7.147666666666661,
+    "em": 0.34866666666666635,
+    "ink": 486.5233333333334
+  },
+  {
+    "number": 8,
+    "text": "molecules.  The success of such investigations served to empha-",
+    "desired": 5.469629629629623,
+    "em": 0.2668112014453475,
+    "ink": 508.77333333333337
+  },
+  {
+    "number": 9,
+    "text": "size the breakdown of Maxwell\u2019s equations in the regime of",
+    "desired": 10.074074074074073,
+    "em": 0.4914182475158084,
+    "ink": 467.3333333333333
+  },
+  {
+    "number": 10,
+    "text": "atomic physics, at least in the matter of radiation.",
+    "desired": 5.74,
+    "em": 0.28,
+    "ink": 391.81666666666666
+  },
+  {
+    "number": 11,
+    "text": "The next problem was a discussion of the relative and absolute",
+    "desired": 4.363333333333335,
+    "em": 0.21284552845528465,
+    "ink": 493.3666666666667
+  },
+  {
+    "number": 12,
+    "text": "intensities of spectral lines.  The investigation of absolute",
+    "desired": 12.295833333333333,
+    "em": 0.5997967479674796,
+    "ink": 459.6333333333333
+  },
+  {
+    "number": 13,
+    "text": "intensities is difficult and even now there is but a small amount",
+    "desired": 6.173333333333332,
+    "em": 0.3011382113821138,
+    "ink": 490.09333333333336
+  },
+  {
+    "number": 14,
+    "text": "of such data.  But there was a wealth of data on relative intensi-",
+    "desired": 5.270769230769229,
+    "em": 0.25711069418386484,
+    "ink": 489.48
+  },
+  {
+    "number": 15,
+    "text": "ties that needed explanation.  The foremost problem was that",
+    "desired": 7.772962962962958,
+    "em": 0.3791689250225833,
+    "ink": 488.04333333333335
+  },
+  {
+    "number": 16,
+    "text": "of the so-called \u201Cselection rules\u201D expressing the fact that the",
+    "desired": 8.856666666666662,
+    "em": 0.432032520325203,
+    "ink": 478.29
+  },
+  {
+    "number": 17,
+    "text": "frequencies corresponding to certain differences of terms do not",
+    "desired": 5.573333333333329,
+    "em": 0.27186991869918675,
+    "ink": 513.4133333333334
+  },
+  {
+    "number": 18,
+    "text": "occur.  Thus, in the spectrum of neutral sodium it is possible",
+    "desired": 8.141818181818179,
+    "em": 0.39716186252771607,
+    "ink": 468.44000000000005
+  },
+  {
+    "number": 19,
+    "text": "to label certain terms as s, p, d, f . . . terms and to make the",
+    "desired": 7.775624999999996,
+    "em": 0.3792987804878047,
+    "ink": 433.59000000000003
+  },
+  {
+    "number": 20,
+    "text": "rule that s terms combine only with p terms, p only with s or d,",
+    "desired": 5.760952380952378,
+    "em": 0.28102206736353064,
+    "ink": 477.3466666666667
+  },
+  {
+    "number": 21,
+    "text": "d only with p or f, etc.  In the hydrogen spectrum such selection",
+    "desired": 5.454358974358972,
+    "em": 0.266066291432145,
+    "ink": 487.09333333333336
+  },
+  {
+    "number": 22,
+    "text": "rules must be employed to get agreement between theory and",
+    "desired": 7.892222222222222,
+    "em": 0.38498644986449865,
+    "ink": 486.96999999999997
+  },
+  {
+    "number": 23,
+    "text": "experiment in the relativistic fine structure and in the Stark and",
+    "desired": 5.350333333333336,
+    "em": 0.2609918699186993,
+    "ink": 504.49666666666667
+  },
+  {
+    "number": 24,
+    "text": "Zeeman effects.  Otherwise the theory would give too many lines.",
+    "desired": 3.9659999999999997,
+    "em": 0.19346341463414632,
+    "ink": 518.34
+  },
+  {
+    "number": 25,
+    "text": "While there were various arguments leading to the necessary",
+    "desired": 5.417499999999995,
+    "em": 0.26426829268292656,
+    "ink": 493.66
+  },
+  {
+    "number": 26,
+    "text": "selection rules, by far the most important development was that",
+    "desired": 5.526666666666659,
+    "em": 0.269593495934959,
+    "ink": 508.26000000000005
+  },
+  {
+    "number": 27,
+    "text": "known as the \u201Ccorrespondence principle,\u201D put forward by Bohr",
+    "desired": 6.582083333333335,
+    "em": 0.3210772357723578,
+    "ink": 505.3433333333333
+  },
+  {
+    "number": 28,
+    "text": "in 1918.  It would lead too far afield to attempt an exposition",
+    "desired": 7.459999999999998,
+    "em": 0.3639024390243902,
+    "ink": 468.48
+  },
+  {
+    "number": 29,
+    "text": "of this principle in detail in this introductory r\u00E9sum\u00E9 of the",
+    "desired": 10.048999999999992,
+    "em": 0.4901951219512191,
+    "ink": 457.5100000000001
+  },
+  {
+    "number": 30,
+    "text": "subject.  The main idea consists in the observation that for large",
+    "desired": 4.965757575757578,
+    "em": 0.2422320768662233,
+    "ink": 503.37666666666667
+  },
+  {
+    "number": 31,
+    "text": "quantum numbers the frequencies given for transitions between",
+    "desired": 5.771428571428559,
+    "em": 0.28153310104529555,
+    "ink": 517.6000000000001
+  },
+  {
+    "number": 32,
+    "text": "neighboring states by Bohr\u2019s rule become asymptotically equal",
+    "desired": 6.883333333333333,
+    "em": 0.3357723577235772,
+    "ink": 509.81666666666666
+  },
+  {
+    "number": 33,
+    "text": "to the actual orbital frequencies of the motion and to linear",
+    "desired": 9.902666666666667,
+    "em": 0.4830569105691057,
+    "ink": 458.97333333333336
+  },
+  {
+    "number": 34,
+    "text": "combinations of integral multiples of them.  These latter fre-",
+    "desired": 8.555555555555546,
+    "em": 0.41734417344173397,
+    "ink": 481.00000000000006
+  },
+  {
+    "number": 35,
+    "text": "quencies are, of course, the ones which would be radiated if",
+    "desired": 9.358666666666661,
+    "em": 0.45652032520325175,
+    "ink": 464.4133333333334
+  },
+  {
+    "number": 36,
+    "text": "Maxwell\u2019s electrodynamics were fully correct.  This asymptotic",
+    "desired": 6.204285714285715,
+    "em": 0.3026480836236934,
+    "ink": 514.57
+  },
+  {
+    "number": 37,
+    "text": "agreement for the frequencies suggests that for states of the atom",
+    "desired": 3.69433333333333,
+    "em": 0.18021138211382098,
+    "ink": 521.0566666666667
+  },
+  {
+    "number": 38,
+    "text": "associated with large quantum numbers the actual radiation",
+    "desired": 10.264285714285709,
+    "em": 0.5006968641114979,
+    "ink": 486.15000000000003
+  },
+  {
+    "number": 39,
+    "text": "intensities may approach to those given by application of classical",
+    "desired": 3.591111111111108,
+    "em": 0.17517615176151746,
+    "ink": 525.6800000000001
+  },
+  {
+    "number": 40,
+    "text": "electrodynamics to the motion.  This connection Bohr postulates.",
+    "desired": 4.1125000000000025,
+    "em": 0.2006097560975611,
+    "ink": 525.1
+  }
+]

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Typewriter</AssemblyName>
+    <Version>0.1.0</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\Typewriter.ico</ApplicationIcon>
+    <RestoreSources></RestoreSources>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\Typewriter.ico" />
+    <Content Include="Assets\Sounds\*.wav" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Assets\Sounds\README.txt" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Fonts\*.otf" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Fonts\*.ttf" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Fonts\ReferenceSpacing\*.ttf" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Fonts\*.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fonts\ReferenceSpacing\README.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
